@@ -1,5 +1,9 @@
 # Revision history for bytestring-aeson-orphans
 
+## Unreleased
+
+* Allow aeson 2.3
+
 ## v0.1.0.2
 
 * Support GHC 9.10
